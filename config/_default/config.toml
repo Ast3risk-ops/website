@@ -54,7 +54,6 @@ buildFuture = false
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
-
 [related]
   contentLimit = 1
   threshold = 80
